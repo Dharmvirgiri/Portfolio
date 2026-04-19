@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+    <div class="bg-orb orb-3" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="progress-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="logo" href="#home">Dharmvir<span>.</span></a>
+        <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <nav class="nav-links" id="primary-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experiments">Experiments</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-cycle" type="button" aria-label="Change color theme">Theme</button>
+    </header>
+
+    <main>
+        <section class="hero reveal" id="home" data-delay="0">
+            <div class="hero-content">
+                <p class="hero-kicker">Front-End Developer</p>
+                <h1>Building clean, high-performance web products with purpose.</h1>
+                <p class="hero-text">
+                    I design and develop modern digital experiences with semantic HTML, scalable CSS, and reliable JavaScript.
+                    <span class="typing-text" aria-live="polite"></span>
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View Work</a>
+                    <a class="btn btn-secondary" href="#contact">Contact Me</a>
+                    <button class="btn btn-rainbow" type="button" id="surpriseBtn">Surprise Me</button>
+                </div>
+            </div>
+            <aside class="hero-panel reveal" data-delay="150">
+                <h3>Quick Snapshot</h3>
+                <p>Focused on responsive interfaces, accessibility, and clean implementation.</p>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <strong>20+</strong>
+                        <span>UI Components</span>
+                    </div>
+                    <div class="stat">
+                        <strong>15+</strong>
+                        <span>Landing Sections</span>
+                    </div>
+                    <div class="stat">
+                        <strong>99%</strong>
+                        <span>Mobile Friendly</span>
+                    </div>
+                    <div class="stat">
+                        <strong>Fast</strong>
+                        <span>Performance First</span>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section class="section reveal" id="about" data-delay="0">
+            <div class="section-heading">
+                <p class="section-label">Who I Am</p>
+                <h2>About Me</h2>
+            </div>
+            <p>
+                I am a detail-focused developer who enjoys transforming ideas into polished and production-ready websites.
+                My approach combines clean code structure, strong visual hierarchy, and thoughtful user interaction.
+            </p>
+        </section>
+
+        <section class="section reveal" id="skills" data-delay="0">
+            <div class="section-heading">
+                <p class="section-label">What I Use</p>
+                <h2>Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="chip">HTML5</div>
+                <div class="chip">CSS3</div>
+                <div class="chip">JavaScript</div>
+                <div class="chip">Responsive Design</div>
+                <div class="chip">Git & GitHub</div>
+                <div class="chip">UI Development</div>
+            </div>
+            <div class="skill-bars">
+                <div class="skill-row reveal" data-delay="100">
+                    <span>HTML/CSS</span>
+                    <div class="bar"><i style="--w: 95%"></i></div>
+                </div>
+                <div class="skill-row reveal" data-delay="170">
+                    <span>JavaScript</span>
+                    <div class="bar"><i style="--w: 88%"></i></div>
+                </div>
+                <div class="skill-row reveal" data-delay="240">
+                    <span>Responsive UI</span>
+                    <div class="bar"><i style="--w: 92%"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="projects" data-delay="0">
+            <div class="section-heading">
+                <p class="section-label">Selected Work</p>
+                <h2>Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="card reveal" data-delay="100">
+                    <h3>Personal Portfolio</h3>
+                    <p>A modern portfolio with animations and mobile-first layout.</p>
+                    <ul class="tag-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </article>
+                <article class="card reveal" data-delay="170">
+                    <h3>Landing Page</h3>
+                    <p>A product landing page designed for higher conversion and speed.</p>
+                    <ul class="tag-list">
+                        <li>Animation</li>
+                        <li>Responsive</li>
+                        <li>Performance</li>
+                    </ul>
+                </article>
+                <article class="card reveal" data-delay="240">
+                    <h3>Task Manager UI</h3>
+                    <p>A clean dashboard interface built with reusable UI components.</p>
+                    <ul class="tag-list">
+                        <li>UI Design</li>
+                        <li>Components</li>
+                        <li>Usability</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="experiments" data-delay="0">
+            <div class="section-heading">
+                <p class="section-label">Creative Lab</p>
+                <h2>Experiments</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="card reveal" data-delay="80">
+                    <h3>Random Creative Prompt</h3>
+                    <p id="promptText">Click below to generate a fresh project idea.</p>
+                    <button class="btn btn-secondary mini-btn" type="button" id="promptBtn">Generate Prompt</button>
+                </article>
+                <article class="card reveal" data-delay="160">
+                    <h3>Pulse Mode</h3>
+                    <p>Toggle a cinematic glow mode for a dramatic visual effect.</p>
+                    <button class="btn btn-secondary mini-btn" type="button" id="pulseBtn">Toggle Pulse</button>
+                </article>
+                <article class="card reveal" data-delay="240">
+                    <h3>Live Color Stats</h3>
+                    <p>Theme updates instantly across every section for a dynamic mood shift.</p>
+                    <ul class="tag-list">
+                        <li>Interactive</li>
+                        <li>Animated</li>
+                        <li>Custom Theme</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="contact" data-delay="0">
+            <div class="section-heading">
+                <p class="section-label">Let Us Connect</p>
+                <h2>Contact</h2>
+            </div>
+            <p>Want to collaborate or hire me? Reach out below.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="mailto:goswamidharmvirgiri80@gmail.com">goswamidharmvirgiri80@gmail.com</a>
+                <a class="btn btn-secondary" href="#" aria-label="LinkedIn profile">LinkedIn</a>
+                <a class="btn btn-secondary" href="#" aria-label="GitHub profile">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>(c) 2026 Aman. Crafted with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
